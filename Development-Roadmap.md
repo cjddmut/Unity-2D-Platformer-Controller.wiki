@@ -6,4 +6,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Add customizeable tween for jumps.
 * Add support for slopes
 * Add support for moving platforms.
-* Change jump, falling, and movement to be based of overall gravity setting instead of assuming -y.
+* Change jump, falling, and movement to be based of overall gravity setting instead of assuming -y (and/or possibly a set gravity vector).
