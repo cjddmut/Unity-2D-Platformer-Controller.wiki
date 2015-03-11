@@ -7,3 +7,7 @@ Crossed out items means this feature has been implemented and is now available i
 * Add support for slopes
 * Add support for moving platforms.
 * Change jump, falling, and movement to be based of overall gravity setting instead of assuming -y (and/or possibly a set gravity vector).
+
+#Future Feature Ideas#
+
+* Create more customizable default controllers for people to drop in their game for immediate support.
