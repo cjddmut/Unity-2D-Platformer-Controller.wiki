@@ -12,3 +12,4 @@ Crossed out items means this feature has been implemented and is now available i
 #Future Feature Ideas#
 
 * Create more customizable default controllers for people to drop in their game for immediate support.
+* More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
