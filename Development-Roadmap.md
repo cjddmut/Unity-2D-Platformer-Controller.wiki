@@ -7,7 +7,8 @@ Crossed out items means this feature has been implemented and is now available i
 * Add customizeable tween for jumps.
 * Add support for slopes
 * Add support for moving platforms.
-* Change jump, falling, and movement to be based of overall gravity setting instead of assuming -y (and/or possibly a set gravity vector).
+* Remove assumption that gravity is always -y.
+* Add support to set individual gravity for the motor.
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
 
 #Future Feature Ideas#
