@@ -10,7 +10,7 @@ Crossed out items means this feature has been implemented and is now available i
 * Remove assumption that gravity is always -y.
 * Add support to set individual gravity for the motor.
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
-* Add slight (tweakable) grace period after walking off an edge that a player can still jump.
+* Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).
 
 #Future Feature Ideas#
 
