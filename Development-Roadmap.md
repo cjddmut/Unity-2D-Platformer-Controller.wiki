@@ -4,11 +4,9 @@ Crossed out items means this feature has been implemented and is now available i
 
 * ~~Remove dependency on velocity and use MovePosition for all movement.~~
 * ~~Add time scale setting for individual slow downs/speed ups.~~
-* Add customizeable tween for jumps.
 * Add support for slopes
-* Add support for moving platforms.
-* Remove assumption that gravity is always -y.
-* Add support to set individual gravity for the motor.
+* ~~Add support for moving platforms.~~
+* Add support for one way platforms
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
 * Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).
 
@@ -16,4 +14,6 @@ Crossed out items means this feature has been implemented and is now available i
 
 * Create more customizable default controllers for people to drop in their game for immediate support.
 * Add in a point driven controller. Could be used for touch or by AI to make the motor go to a certain point.
-* Add support for one way platforms
+* Remove assumption that gravity is always -y.
+* Add support to set individual gravity for the motor.
+* Add customizeable tween for jumps.
