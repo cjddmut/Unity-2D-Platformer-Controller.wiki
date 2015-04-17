@@ -8,7 +8,7 @@ Crossed out items means this feature has been implemented and is now available i
 * ~~Add support for moving platforms.~~
 * Add support for one way platforms
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
-* Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).
+* ~~Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).~~
 
 #Future Feature Ideas#
 
