@@ -10,6 +10,7 @@ Crossed out items means this feature has been implemented and is now available i
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
 * ~~Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).~~
 * Add toggle to change between time or frames for determining durations in the editor.
+* Add minimum distance to keep from catching on edges (like skin width on Character Controller).
 
 #Future Feature Ideas#
 
