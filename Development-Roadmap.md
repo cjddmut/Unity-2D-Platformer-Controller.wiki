@@ -11,6 +11,7 @@ Crossed out items means this feature has been implemented and is now available i
 * ~~Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).~~
 * Add toggle to change between time or frames for determining durations in the editor.
 * Add minimum distance to keep from catching on edges (like skin width on Character Controller).
+* Add read only useful information based off current settings. Such as max vertical jump distance.
 
 #Future Feature Ideas#
 
