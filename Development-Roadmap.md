@@ -14,7 +14,7 @@ Crossed out items means this feature has been implemented and is now available i
 * Add read only useful information based off current settings. Such as max horizontal jump distance.
 * Customize angles of wall jumps with a slider in the inspector.
 * Wall slide acceleration and max speed instead of constant speed.
-* Falling deceleration when over mad fall instead of clamp.
+* Falling deceleration when over max fall speed instead of clamp.
 
 #Future Feature Ideas#
 
