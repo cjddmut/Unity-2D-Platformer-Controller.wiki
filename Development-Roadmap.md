@@ -25,3 +25,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Add support to set individual gravity for the motor.
 * Add customizeable tween for jumps.
 * Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.
+* With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).
