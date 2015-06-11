@@ -4,7 +4,7 @@ Crossed out items means this feature has been implemented and is now available i
 
 * ~~Remove dependency of Rigidbody2D.~~
 * ~~Add time scale setting for individual slow downs/speed ups.~~
-* Add support for slopes
+* ~~Add support for slopes~~
 * ~~Add support for moving platforms.~~
 * ~~Add support for one way platforms~~
 * More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
@@ -15,6 +15,8 @@ Crossed out items means this feature has been implemented and is now available i
 * Customize angles of wall jumps with a slider in the inspector.
 * Wall slide acceleration and max speed instead of constant speed.
 * Falling deceleration when over max fall speed instead of clamp.
+* Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.
+* With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).
 
 #Future Feature Ideas#
 
@@ -24,5 +26,3 @@ Crossed out items means this feature has been implemented and is now available i
 * Remove assumption that gravity is always -y.
 * Add support to set individual gravity for the motor.
 * Add customizeable tween for jumps.
-* Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.
-* With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).
