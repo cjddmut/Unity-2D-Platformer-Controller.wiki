@@ -24,3 +24,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Remove assumption that gravity is always -y.
 * Add support to set individual gravity for the motor.
 * Add customizeable tween for jumps.
+* Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.
