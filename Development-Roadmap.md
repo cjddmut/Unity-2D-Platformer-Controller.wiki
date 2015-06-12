@@ -11,12 +11,12 @@ Crossed out items means this feature has been implemented and is now available i
 * ~~Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).~~
 * Add toggle to change between time or frames for determining durations in the editor.
 * ~~Add minimum distance to keep from catching on edges (like skin width on Character Controller).~~
-* Add read only useful information based off current settings. Such as max horizontal jump distance.
-* Customize angles of wall jumps with a slider in the inspector.
+* ~~Add read only useful information based off current settings. Such as max horizontal jump distance.~~
+* ~~Customize angles of wall jumps with a slider in the inspector.~~
 * Wall slide acceleration and max speed instead of constant speed.
 * Falling deceleration when over max fall speed instead of clamp.
-* Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.
-* With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).
+* ~~Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.~~
+* ~~With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).~~
 
 #Future Feature Ideas#
 
