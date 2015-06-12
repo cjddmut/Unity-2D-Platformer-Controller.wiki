@@ -17,6 +17,7 @@ Crossed out items means this feature has been implemented and is now available i
 * Falling deceleration when over max fall speed instead of clamp.
 * ~~Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.~~
 * ~~With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).~~
+* Allow number of iterations for more smooth motion.
 
 #Future Feature Ideas#
 
@@ -26,3 +27,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Remove assumption that gravity is always -y.
 * Add support to set individual gravity for the motor.
 * Add customizeable tween for jumps.
+* Add a 'dash along slope' dash option.
