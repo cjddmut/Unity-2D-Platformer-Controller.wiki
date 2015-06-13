@@ -28,3 +28,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Add support to set individual gravity for the motor.
 * Add customizeable tween for jumps.
 * Add a 'dash along slope' dash option.
+* With dependency of Rigidbody2D gone, create extrapolation and interpolation.
