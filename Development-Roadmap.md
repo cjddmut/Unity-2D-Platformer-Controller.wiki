@@ -2,22 +2,22 @@
 
 Crossed out items means this feature has been implemented and is now available in the [develop branch](https://github.com/cjddmut/Unity-2D-Platformer-Controller).
 
+* Add toggle to change between time or frames for determining durations in the editor.
+* Wall slide acceleration and max speed instead of constant speed.
+* Falling deceleration when over max fall speed instead of clamp.
 * ~~Remove dependency of Rigidbody2D.~~
 * ~~Add time scale setting for individual slow downs/speed ups.~~
 * ~~Add support for slopes~~
 * ~~Add support for moving platforms.~~
 * ~~Add support for one way platforms~~
-* More demo scenes that show different ways that Unity 2D Platformer Controller can be used.
+* ~~More demo scenes that show different ways that Unity 2D Platformer Controller can be used.~~
 * ~~Add slight (tweakable) grace period after walking off an edge that a player can still jump (without using an air jump).~~
-* Add toggle to change between time or frames for determining durations in the editor.
 * ~~Add minimum distance to keep from catching on edges (like skin width on Character Controller).~~
 * ~~Add read only useful information based off current settings. Such as max horizontal jump distance.~~
 * ~~Customize angles of wall jumps with a slider in the inspector.~~
-* Wall slide acceleration and max speed instead of constant speed.
-* Falling deceleration when over max fall speed instead of clamp.
 * ~~Add configurable checks to tell the motor to not bother for one way platforms, edge catching, or slopes.~~
 * ~~With all the various features being implemented the motor is getting more and more expensive to compute all the ray/box casts. General optimizations should be made (maybe smart assumptions).~~
-* Allow number of iterations for more smooth motion.
+* ~~Allow number of iterations for more smooth motion.~~
 
 #Future Feature Ideas#
 
