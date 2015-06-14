@@ -3,7 +3,7 @@
 Crossed out items means this feature has been implemented and is now available in the [develop branch](https://github.com/cjddmut/Unity-2D-Platformer-Controller).
 
 * Add toggle to change between time or frames for determining durations in the editor.
-* Wall slide acceleration and max speed instead of constant speed.
+* ~~Wall slide acceleration and max speed instead of constant speed.~~
 * ~~Falling deceleration when over max fall speed instead of clamp.~~
 * ~~Remove dependency of Rigidbody2D.~~
 * ~~Add time scale setting for individual slow downs/speed ups.~~
@@ -26,6 +26,6 @@ Crossed out items means this feature has been implemented and is now available i
 * Add in a point driven controller. Could be used for touch or by AI to make the motor go to a certain point.
 * Remove assumption that gravity is always -y.
 * Add support to set individual gravity for the motor.
-* Add customizeable tween for jumps.
+* Add easing function support to as much of the motor as possible (acceleration, jump, skidding, anything).
 * Add a 'dash along slope' dash option.
 * With dependency of Rigidbody2D gone, create extrapolation and interpolation.
