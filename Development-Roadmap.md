@@ -2,7 +2,6 @@
 
 Crossed out items means this feature has been implemented and is now available in the [develop branch](https://github.com/cjddmut/Unity-2D-Platformer-Controller).
 
-* Add toggle to change between time or frames for determining durations in the editor.
 * ~~Wall slide acceleration and max speed instead of constant speed.~~
 * ~~Falling deceleration when over max fall speed instead of clamp.~~
 * ~~Remove dependency of Rigidbody2D.~~
