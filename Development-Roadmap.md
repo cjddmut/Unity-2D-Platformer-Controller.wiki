@@ -28,3 +28,4 @@ Crossed out items means this feature has been implemented and is now available i
 * Add easing function support to as much of the motor as possible (acceleration, jump, skidding, anything).
 * Add a 'dash along slope' dash option. Can also add animation curves.
 * Use Rigidbody2D.MovePosition if a Rigidbody2D is attached
+* Add a 'snap to increment' setting...this could be used to make sure the motor is 'pixel perfect'.
